@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "title": "Data, Cloud & AI Consulting",
+    "description": "Tiza Data Consulting - Technology consulting firm specializing in data engineering, cloud solutions, artificial intelligence and web development. We transform businesses with technology."
+  },
+  "hero": {
+    "title": {
+      "line1": "Transform your business with",
+      "highlight": "data",
+      "line2": " and artificial intelligence"
+    },
+    "subtitle": "We are experts in data engineering, cloud solutions and AI. We help you make better data-driven decisions.",
+    "cta": {
+      "primary": "Contact us now",
+      "secondary": "View services"
+    }
+  },
+  "partners": {
+    "title": "We work with the best technologies"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "We offer comprehensive technology solutions to drive your business growth",
+    "dataEngineering": {
+      "title": "Data Engineering",
+      "desc": "We design and build scalable, efficient data pipelines in the cloud to transform your data into value."
+    },
+    "cloud": {
+      "title": "Cloud Solutions",
+      "desc": "We migrate and optimize your infrastructure on AWS, Azure or Google Cloud with industry best practices."
+    },
+    "ai": {
+      "title": "Artificial Intelligence",
+      "desc": "We implement machine learning and generative AI solutions to automate and optimize your processes."
+    },
+    "webDev": {
+      "title": "Web Development",
+      "desc": "We create modern, fast and scalable web applications with the latest market technologies."
+    }
+  },
+  "about": {
+    "title": "About Us",
+    "paragraph1": "We are a technology consulting firm founded in Madrid with a team passionate about data and innovation. We work with companies of all sizes to help them harness the power of their data.",
+    "paragraph2": "Our approach combines technical expertise with deep business understanding to deliver solutions that truly make an impact.",
+    "stats": {
+      "projects": "Projects",
+      "clients": "Clients",
+      "years": "Years"
+    },
+    "values": {
+      "title": "Our Values",
+      "innovation": {
+        "title": "Innovation",
+        "desc": "Always seeking the best technology solutions"
+      },
+      "excellence": {
+        "title": "Excellence",
+        "desc": "Committed to quality in every project"
+      },
+      "transparency": {
+        "title": "Transparency",
+        "desc": "Clear and honest communication with our clients"
+      },
+      "commitment": {
+        "title": "Commitment",
+        "desc": "Your success is our success"
+      }
+    }
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Latest news and articles about data, cloud and AI",
+    "posts": {
+      "post1": {
+        "title": "Data Engineering Trends for 2025",
+        "excerpt": "Discover the technologies and methodologies that will shape the future of data processing in enterprises."
+      },
+      "post2": {
+        "title": "Complete Guide to Cloud Migration",
+        "excerpt": "Everything you need to know to migrate your infrastructure to AWS, Azure or Google Cloud safely."
+      },
+      "post3": {
+        "title": "Generative AI in the Business Environment",
+        "excerpt": "How companies are leveraging ChatGPT and other AI tools to improve their productivity."
+      }
+    }
+  },
+  "clients": {
+    "title": "Clients who trust us",
+    "subtitle": "Companies from various sectors that have transformed their business with our solutions"
+  },
+  "reviews": {
+    "title": "What our clients say",
+    "subtitle": "Testimonials from companies that have worked with us",
+    "items": {
+      "0": {
+        "name": "María García",
+        "role": "CTO at TechStartup",
+        "text": "Tiza Data helped us build a robust data platform that has transformed our decision-making. Their team is highly professional and committed."
+      },
+      "1": {
+        "name": "Carlos Rodríguez",
+        "role": "IT Director at RetailCorp",
+        "text": "The cloud migration was flawless. We reduced costs by 40% and improved our system performance. Highly recommended."
+      },
+      "2": {
+        "name": "Ana Martínez",
+        "role": "CEO at DataDriven",
+        "text": "Thanks to their AI solutions, we have automated processes that used to take us days. The ROI has been spectacular from day one."
+      }
+    }
+  },
+  "contact": {
+    "title": "Let's talk about your project",
+    "subtitle": "Have a project in mind? Tell us about it and we'll help you make it happen.",
+    "info": {
+      "email": {
+        "label": "Email"
+      },
+      "phone": {
+        "label": "Phone"
+      },
+      "address": {
+        "label": "Address"
+      }
+    },
+    "form": {
+      "name": "Name",
+      "namePlaceholder": "Your name",
+      "email": "Email",
+      "emailPlaceholder": "your@email.com",
+      "company": "Company",
+      "companyPlaceholder": "Your company (optional)",
+      "message": "Message",
+      "messagePlaceholder": "Tell us about your project...",
+      "privacy": {
+        "text": "I accept the",
+        "link": "privacy policy"
+      },
+      "submit": "Send message"
+    }
+  }
+}

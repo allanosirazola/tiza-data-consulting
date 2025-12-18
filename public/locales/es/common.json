@@ -1,0 +1,38 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "services": "Servicios",
+    "about": "Nosotros",
+    "blog": "Blog",
+    "jobs": "Trabajos",
+    "contact": "Contacto"
+  },
+  "footer": {
+    "description": "Consultora tecnológica especializada en ingeniería de datos, soluciones cloud, inteligencia artificial y desarrollo web. Transformamos empresas con tecnología.",
+    "language": "Idioma",
+    "services": "Servicios",
+    "servicesList": {
+      "dataEngineering": "Ingeniería de Datos",
+      "cloud": "Soluciones Cloud",
+      "ai": "Inteligencia Artificial",
+      "webDev": "Desarrollo Web"
+    },
+    "quickLinks": "Enlaces Rápidos",
+    "about": "Sobre Nosotros",
+    "careers": "Trabaja con Nosotros",
+    "contact": "Contacto",
+    "contactUs": "Contacto",
+    "followUs": "Síguenos",
+    "rights": "Todos los derechos reservados.",
+    "legalNotice": "Aviso Legal",
+    "privacyPolicy": "Política de Privacidad",
+    "cookiePolicy": "Política de Cookies"
+  },
+  "cta": {
+    "contact": "Contactar",
+    "learnMore": "Saber más",
+    "apply": "Aplicar",
+    "readMore": "Leer más",
+    "backToHome": "Volver al inicio"
+  }
+}

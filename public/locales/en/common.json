@@ -1,0 +1,38 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "about": "About Us",
+    "blog": "Blog",
+    "jobs": "Careers",
+    "contact": "Contact"
+  },
+  "footer": {
+    "description": "Technology consulting firm specializing in data engineering, cloud solutions, artificial intelligence, and web development. We transform businesses with technology.",
+    "language": "Language",
+    "services": "Services",
+    "servicesList": {
+      "dataEngineering": "Data Engineering",
+      "cloud": "Cloud Solutions",
+      "ai": "Artificial Intelligence",
+      "webDev": "Web Development"
+    },
+    "quickLinks": "Quick Links",
+    "about": "About Us",
+    "careers": "Careers",
+    "contact": "Contact",
+    "contactUs": "Contact Us",
+    "followUs": "Follow Us",
+    "rights": "All rights reserved.",
+    "legalNotice": "Legal Notice",
+    "privacyPolicy": "Privacy Policy",
+    "cookiePolicy": "Cookie Policy"
+  },
+  "cta": {
+    "contact": "Contact Us",
+    "learnMore": "Learn More",
+    "apply": "Apply",
+    "readMore": "Read More",
+    "backToHome": "Back to Home"
+  }
+}

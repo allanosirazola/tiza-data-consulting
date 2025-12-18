@@ -1,0 +1,134 @@
+{
+  "common": {
+    "home": "Inicio"
+  },
+  "legalNotice": {
+    "title": "Aviso Legal",
+    "metaDescription": "Aviso legal y condiciones de uso del sitio web de Tiza Data Consulting.",
+    "lastUpdated": "Última actualización",
+    "updateDate": "Enero 2025",
+    "sections": {
+      "companyInfo": {
+        "title": "Información del Titular",
+        "companyName": "Razón Social",
+        "cif": "CIF",
+        "address": "Domicilio Social",
+        "email": "Email",
+        "phone": "Teléfono",
+        "registry": "Registro Mercantil"
+      },
+      "termsOfUse": {
+        "title": "Condiciones de Uso",
+        "content1": "El acceso y uso de este sitio web atribuye la condición de usuario e implica la aceptación plena y sin reservas de todas y cada una de las disposiciones incluidas en este Aviso Legal.",
+        "content2": "El usuario se compromete a hacer un uso adecuado de los contenidos y servicios que Tiza Data Consulting ofrece a través de su portal web y a no emplearlos para incurrir en actividades ilícitas o contrarias a la buena fe y al ordenamiento legal."
+      },
+      "intellectualProperty": {
+        "title": "Propiedad Intelectual e Industrial",
+        "content1": "Todos los contenidos del sitio web, incluyendo textos, fotografías, gráficos, imágenes, iconos, tecnología, software, así como su diseño gráfico y códigos fuente, constituyen una obra cuya propiedad pertenece a Tiza Data Consulting, sin que puedan entenderse cedidos al usuario ninguno de los derechos de explotación sobre los mismos más allá de lo estrictamente necesario para el correcto uso de la web.",
+        "content2": "Las marcas, nombres comerciales o signos distintivos son titularidad de Tiza Data Consulting, sin que pueda entenderse que el acceso al sitio web atribuya ningún derecho sobre las citadas marcas, nombres comerciales y/o signos distintivos."
+      },
+      "liability": {
+        "title": "Exclusión de Responsabilidad",
+        "content1": "Tiza Data Consulting no se hace responsable de:",
+        "list1": "La falta de disponibilidad, mantenimiento y efectivo funcionamiento de la web o de sus servicios y contenidos.",
+        "list2": "La falta de utilidad, adecuación o validez de la web o de sus servicios o contenidos para satisfacer necesidades, actividades o resultados concretos o expectativas de los usuarios.",
+        "list3": "La existencia de virus, programas maliciosos o lesivos en los contenidos.",
+        "list4": "La recepción, obtención, almacenamiento, difusión o transmisión, por parte de los usuarios, de los contenidos."
+      },
+      "links": {
+        "title": "Enlaces a Terceros",
+        "content": "Este sitio web puede contener enlaces a sitios web de terceros. Tiza Data Consulting no asume ninguna responsabilidad por el contenido, exactitud o prácticas de privacidad de sitios web de terceros enlazados desde este sitio."
+      },
+      "applicableLaw": {
+        "title": "Legislación Aplicable y Jurisdicción",
+        "content": "Para la resolución de todas las controversias o cuestiones relacionadas con el presente sitio web o de las actividades en él desarrolladas, será de aplicación la legislación española, a la que se someten expresamente las partes, siendo competentes para la resolución de todos los conflictos derivados o relacionados con su uso los Juzgados y Tribunales de Madrid."
+      },
+      "contact": {
+        "title": "¿Tienes alguna pregunta?",
+        "content": "Si tienes cualquier consulta relacionada con este aviso legal, no dudes en contactarnos."
+      }
+    }
+  },
+  "privacyPolicy": {
+    "title": "Política de Privacidad",
+    "metaDescription": "Política de privacidad y protección de datos de Tiza Data Consulting conforme al RGPD.",
+    "lastUpdated": "Última actualización",
+    "updateDate": "Enero 2025",
+    "gdprBanner": {
+      "title": "Cumplimiento RGPD",
+      "content": "Esta política de privacidad está diseñada para cumplir con el Reglamento General de Protección de Datos (RGPD) de la Unión Europea y la Ley Orgánica de Protección de Datos y Garantía de Derechos Digitales (LOPDGDD) de España."
+    },
+    "sections": {
+      "dataController": {
+        "title": "Responsable del Tratamiento",
+        "company": "Empresa",
+        "cif": "CIF",
+        "address": "Dirección",
+        "dpo": "Delegado de Protección de Datos"
+      },
+      "dataCollection": {
+        "title": "Datos que Recopilamos",
+        "intro": "Recopilamos diferentes tipos de información para proporcionar y mejorar nuestros servicios:",
+        "identification": {
+          "title": "Datos de identificación",
+          "name": "Nombre y apellidos",
+          "email": "Correo electrónico",
+          "phone": "Teléfono",
+          "company": "Empresa"
+        },
+        "technical": {
+          "title": "Datos técnicos",
+          "ip": "Dirección IP",
+          "browser": "Tipo de navegador",
+          "device": "Dispositivo utilizado",
+          "navigation": "Datos de navegación"
+        }
+      },
+      "purpose": {
+        "title": "Finalidad del Tratamiento",
+        "intro": "Sus datos personales serán tratados para las siguientes finalidades:",
+        "list1": "Gestionar las solicitudes de información y contacto realizadas a través de los formularios de la web.",
+        "list2": "Enviar comunicaciones comerciales sobre nuestros servicios, previo consentimiento expreso.",
+        "list3": "Gestionar los procesos de selección de personal cuando envíe su candidatura.",
+        "list4": "Analizar el uso del sitio web para mejorar nuestros servicios y la experiencia del usuario."
+      },
+      "legalBasis": {
+        "title": "Base Legal del Tratamiento",
+        "intro": "La base legal para el tratamiento de sus datos depende del tipo de tratamiento:",
+        "consent": "Consentimiento del interesado: para el envío de comunicaciones comerciales.",
+        "contract": "Ejecución de un contrato: para la prestación de servicios contratados.",
+        "legitimateInterest": "Interés legítimo: para mejorar nuestros servicios y la seguridad del sitio web.",
+        "legalObligation": "Obligación legal: para cumplir con las obligaciones legales aplicables."
+      },
+      "retention": {
+        "title": "Conservación de los Datos",
+        "content": "Los datos personales se conservarán mientras se mantenga la relación comercial o durante los años necesarios para cumplir con las obligaciones legales. Una vez finalizada la relación, los datos se bloquearán durante el plazo de prescripción de las acciones legales que pudieran derivarse y se eliminarán una vez transcurrido dicho plazo."
+      },
+      "rights": {
+        "title": "Derechos del Usuario",
+        "intro": "De acuerdo con el RGPD, usted tiene los siguientes derechos:",
+        "access": "Acceso",
+        "rectification": "Rectificación",
+        "erasure": "Supresión",
+        "restriction": "Limitación",
+        "portability": "Portabilidad",
+        "objection": "Oposición",
+        "exercise": "Para ejercer estos derechos, puede enviar una solicitud a dpo@tizadataconsulting.com adjuntando copia de su DNI o documento identificativo equivalente."
+      },
+      "thirdParties": {
+        "title": "Comunicación de Datos a Terceros",
+        "content": "No se cederán datos a terceros, salvo obligación legal. En caso de ser necesaria alguna cesión, se informará previamente al usuario solicitando su consentimiento cuando así lo exija la normativa vigente."
+      },
+      "security": {
+        "title": "Medidas de Seguridad",
+        "content": "Tiza Data Consulting ha adoptado las medidas técnicas y organizativas necesarias para garantizar la seguridad e integridad de los datos personales, así como para evitar su alteración, pérdida, tratamiento o acceso no autorizado, conforme al estado de la tecnología, la naturaleza de los datos almacenados y los riesgos a que están expuestos."
+      },
+      "contact": {
+        "title": "Contacto y Reclamaciones",
+        "content": "Si tienes cualquier duda sobre nuestra política de privacidad o quieres ejercer tus derechos, contacta con nuestro Delegado de Protección de Datos. También puedes presentar una reclamación ante la Agencia Española de Protección de Datos (AEPD).",
+        "dpoEmail": "dpo@tizadataconsulting.com",
+        "aepd": "Ir a la AEPD"
+      }
+    }
+  }
+}

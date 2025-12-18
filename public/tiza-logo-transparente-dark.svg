@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <!-- Gradiente principal azul-teal -->
+    <linearGradient id="mainGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0EA5E9;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#06B6D4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#14B8A6;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Gradiente secundario para acentos -->
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#3B82F6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8B5CF6;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Sombra suave -->
+    <filter id="softShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#0EA5E9" flood-opacity="0.3"/>
+    </filter>
+    
+    <!-- Glow effect -->
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Elemento principal: T estilizada con nodos de datos -->
+  <g transform="translate(200, 100)" filter="url(#softShadow)">
+    <!-- Barra horizontal de la T -->
+    <rect x="-90" y="-80" width="180" height="24" rx="12" fill="url(#mainGradient)"/>
+    
+    <!-- Barra vertical de la T -->
+    <rect x="-12" y="-68" width="24" height="140" rx="12" fill="url(#mainGradient)"/>
+    
+    <!-- Nodos de datos conectados -->
+    <g filter="url(#glow)">
+      <!-- Nodo superior izquierdo -->
+      <circle cx="-70" cy="-68" r="10" fill="#F0F9FF"/>
+      <circle cx="-70" cy="-68" r="6" fill="url(#accentGradient)"/>
+      
+      <!-- Nodo superior derecho -->
+      <circle cx="70" cy="-68" r="10" fill="#F0F9FF"/>
+      <circle cx="70" cy="-68" r="6" fill="url(#accentGradient)"/>
+      
+      <!-- Nodo central -->
+      <circle cx="0" cy="-20" r="12" fill="#F0F9FF"/>
+      <circle cx="0" cy="-20" r="8" fill="url(#mainGradient)"/>
+      
+      <!-- Nodo inferior -->
+      <circle cx="0" cy="72" r="14" fill="#F0F9FF"/>
+      <circle cx="0" cy="72" r="9" fill="url(#accentGradient)"/>
+    </g>
+    
+    <!-- Líneas de conexión -->
+    <g stroke="url(#mainGradient)" stroke-width="2" fill="none" opacity="0.6">
+      <path d="M-70,-58 Q-35,-40 0,-20"/>
+      <path d="M70,-58 Q35,-40 0,-20"/>
+      <path d="M0,-8 L0,58"/>
+    </g>
+    
+    <!-- Pequeños puntos de datos flotantes -->
+    <circle cx="-45" cy="-45" r="3" fill="#06B6D4" opacity="0.8"/>
+    <circle cx="45" cy="-45" r="3" fill="#06B6D4" opacity="0.8"/>
+    <circle cx="20" cy="30" r="2" fill="#8B5CF6" opacity="0.7"/>
+    <circle cx="-15" cy="45" r="2" fill="#3B82F6" opacity="0.7"/>
+  </g>
+  
+  <!-- Texto: TIZA -->
+  <text x="200" y="230" text-anchor="middle" font-family="'Segoe UI', 'SF Pro Display', Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="12" fill="#F8FAFC">
+    TIZA
+  </text>
+  
+  <!-- Texto: DATA CONSULTING -->
+  <text x="200" y="265" text-anchor="middle" font-family="'Segoe UI', 'SF Pro Display', Arial, sans-serif" font-size="14" font-weight="400" letter-spacing="6" fill="#94A3B8">
+    DATA CONSULTING
+  </text>
+  
+  <!-- Línea decorativa bajo el texto -->
+  <line x1="120" y1="280" x2="280" y2="280" stroke="url(#mainGradient)" stroke-width="2" stroke-linecap="round"/>
+</svg>

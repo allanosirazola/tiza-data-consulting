@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "title": "Consultoría de Datos, Cloud e IA",
+    "description": "Tiza Data Consulting - Consultora tecnológica especializada en ingeniería de datos, soluciones cloud, inteligencia artificial y desarrollo web. Transformamos empresas con tecnología."
+  },
+  "hero": {
+    "title": {
+      "line1": "Transformamos tu empresa con",
+      "highlight": "datos",
+      "line2": " e inteligencia artificial"
+    },
+    "subtitle": "Somos expertos en ingeniería de datos, soluciones cloud e IA. Te ayudamos a tomar mejores decisiones basadas en datos.",
+    "cta": {
+      "primary": "Contactar ahora",
+      "secondary": "Ver servicios"
+    }
+  },
+  "partners": {
+    "title": "Trabajamos con las mejores tecnologías"
+  },
+  "services": {
+    "title": "Nuestros Servicios",
+    "subtitle": "Ofrecemos soluciones tecnológicas integrales para impulsar el crecimiento de tu negocio",
+    "dataEngineering": {
+      "title": "Ingeniería de Datos",
+      "desc": "Diseñamos y construimos pipelines de datos escalables y eficientes en la nube para transformar tus datos en valor."
+    },
+    "cloud": {
+      "title": "Soluciones Cloud",
+      "desc": "Migramos y optimizamos tu infraestructura en AWS, Azure o Google Cloud con las mejores prácticas del sector."
+    },
+    "ai": {
+      "title": "Inteligencia Artificial",
+      "desc": "Implementamos soluciones de machine learning y IA generativa para automatizar y optimizar tus procesos."
+    },
+    "webDev": {
+      "title": "Desarrollo Web",
+      "desc": "Creamos aplicaciones web modernas, rápidas y escalables con las últimas tecnologías del mercado."
+    }
+  },
+  "about": {
+    "title": "Sobre Nosotros",
+    "paragraph1": "Somos una consultora tecnológica fundada en Madrid con un equipo apasionado por los datos y la innovación. Trabajamos con empresas de todos los tamaños para ayudarles a aprovechar el poder de sus datos.",
+    "paragraph2": "Nuestro enfoque combina experiencia técnica con una profunda comprensión del negocio para entregar soluciones que realmente generan impacto.",
+    "stats": {
+      "projects": "Proyectos",
+      "clients": "Clientes",
+      "years": "Años"
+    },
+    "values": {
+      "title": "Nuestros Valores",
+      "innovation": {
+        "title": "Innovación",
+        "desc": "Siempre buscando las mejores soluciones tecnológicas"
+      },
+      "excellence": {
+        "title": "Excelencia",
+        "desc": "Comprometidos con la calidad en cada proyecto"
+      },
+      "transparency": {
+        "title": "Transparencia",
+        "desc": "Comunicación clara y honesta con nuestros clientes"
+      },
+      "commitment": {
+        "title": "Compromiso",
+        "desc": "Tu éxito es nuestro éxito"
+      }
+    }
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Últimas noticias y artículos sobre datos, cloud e IA",
+    "posts": {
+      "post1": {
+        "title": "Tendencias en Ingeniería de Datos para 2025",
+        "excerpt": "Descubre las tecnologías y metodologías que marcarán el futuro del procesamiento de datos en las empresas."
+      },
+      "post2": {
+        "title": "Guía completa de migración a la nube",
+        "excerpt": "Todo lo que necesitas saber para migrar tu infraestructura a AWS, Azure o Google Cloud de forma segura."
+      },
+      "post3": {
+        "title": "IA Generativa en el entorno empresarial",
+        "excerpt": "Cómo las empresas están aprovechando ChatGPT y otras herramientas de IA para mejorar su productividad."
+      }
+    }
+  },
+  "clients": {
+    "title": "Clientes que confían en nosotros",
+    "subtitle": "Empresas de diversos sectores que han transformado su negocio con nuestras soluciones"
+  },
+  "reviews": {
+    "title": "Lo que dicen nuestros clientes",
+    "subtitle": "Testimonios de empresas que han trabajado con nosotros",
+    "items": {
+      "0": {
+        "name": "María García",
+        "role": "CTO en TechStartup",
+        "text": "Tiza Data nos ayudó a construir una plataforma de datos robusta que ha transformado nuestra toma de decisiones. Su equipo es altamente profesional y comprometido."
+      },
+      "1": {
+        "name": "Carlos Rodríguez",
+        "role": "Director de IT en RetailCorp",
+        "text": "La migración a la nube fue impecable. Redujimos costes en un 40% y mejoramos el rendimiento de nuestros sistemas. Totalmente recomendables."
+      },
+      "2": {
+        "name": "Ana Martínez",
+        "role": "CEO en DataDriven",
+        "text": "Gracias a sus soluciones de IA, hemos automatizado procesos que antes nos llevaban días. El ROI ha sido espectacular desde el primer mes."
+      }
+    }
+  },
+  "contact": {
+    "title": "Hablemos de tu proyecto",
+    "subtitle": "¿Tienes un proyecto en mente? Cuéntanos y te ayudamos a hacerlo realidad.",
+    "info": {
+      "email": {
+        "label": "Email"
+      },
+      "phone": {
+        "label": "Teléfono"
+      },
+      "address": {
+        "label": "Dirección"
+      }
+    },
+    "form": {
+      "name": "Nombre",
+      "namePlaceholder": "Tu nombre",
+      "email": "Email",
+      "emailPlaceholder": "tu@email.com",
+      "company": "Empresa",
+      "companyPlaceholder": "Tu empresa (opcional)",
+      "message": "Mensaje",
+      "messagePlaceholder": "Cuéntanos sobre tu proyecto...",
+      "privacy": {
+        "text": "Acepto la",
+        "link": "política de privacidad"
+      },
+      "submit": "Enviar mensaje"
+    }
+  }
+}

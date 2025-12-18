@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "title": "Careers",
+    "description": "Join Tiza Data Consulting. Job openings in data engineering, development and AI consulting."
+  },
+  "title": "Careers",
+  "subtitle": "Want to be part of an innovative technology consulting firm? Check out our open positions.",
+  "openPositions": "Open Positions",
+  "viewOffer": "View position",
+  "backToJobs": "View all positions",
+  "whyJoin": {
+    "title": "Why join Tiza?",
+    "benefits": {
+      "flexibility": {
+        "title": "Flexibility",
+        "desc": "Remote or hybrid work according to your needs"
+      },
+      "growth": {
+        "title": "Growth",
+        "desc": "Continuous training and personalized career plan"
+      },
+      "projects": {
+        "title": "Projects",
+        "desc": "Work with cutting-edge technologies and top clients"
+      }
+    }
+  },
+  "spontaneous": {
+    "title": "Can't find your ideal position?",
+    "subtitle": "Send us your CV and we'll contact you when an opportunity matching your profile arises.",
+    "cta": "Submit application"
+  },
+  "types": {
+    "fullTime": "Full time",
+    "partTime": "Part time",
+    "contract": "Contract"
+  },
+  "departments": {
+    "engineering": "Data Engineering",
+    "development": "Development",
+    "ai": "Artificial Intelligence"
+  },
+  "positions": {
+    "dataEngineer": {
+      "title": "Data Engineer",
+      "location": "Madrid / Remote",
+      "excerpt": "Design and build scalable data pipelines in the cloud.",
+      "description": "Are you passionate about data? We are looking for a Data Engineer to design, build and maintain scalable data pipelines in the cloud. You will work with the latest technologies in the industry and participate in challenging projects for top-tier clients.",
+      "responsibilities": [
+        "Design and implement scalable data architectures",
+        "Develop robust and efficient ETL/ELT pipelines",
+        "Optimize query and data process performance",
+        "Collaborate with analytics and AI teams to deliver data solutions"
+      ],
+      "requirements": [
+        "3+ years of experience in data engineering",
+        "Proficiency in Python and SQL",
+        "Experience with cloud platforms (AWS, Azure or GCP)",
+        "Knowledge of Big Data tools (Spark, Databricks, etc.)"
+      ]
+    },
+    "fullstack": {
+      "title": "Fullstack Developer",
+      "location": "Remote",
+      "excerpt": "Develop innovative web solutions and apps with React and Node.js.",
+      "description": "Join our development team to create innovative web solutions and applications. We are looking for profiles with experience in React, Node.js and a desire to learn and contribute in a dynamic and collaborative environment.",
+      "responsibilities": [
+        "Develop web applications with React and Node.js",
+        "Design and implement REST and GraphQL APIs",
+        "Participate in team technical decision-making",
+        "Perform code reviews and mentor junior developers"
+      ],
+      "requirements": [
+        "3+ years of experience in fullstack development",
+        "Proficiency in React, TypeScript and Node.js",
+        "Experience with SQL and NoSQL databases",
+        "Knowledge of CI/CD and agile methodologies"
+      ]
+    },
+    "aiConsultant": {
+      "title": "AI Consultant",
+      "location": "Madrid / Hybrid",
+      "excerpt": "Participate in machine learning, NLP and automation projects.",
+      "description": "If you're passionate about AI and want to help companies transform their processes, we're looking for you! You will participate in machine learning, NLP and generative AI automation projects for clients in various sectors.",
+      "responsibilities": [
+        "Design and implement machine learning solutions",
+        "Develop NLP and text processing models",
+        "Integrate generative AI solutions into enterprise applications",
+        "Communicate results and recommendations to clients"
+      ],
+      "requirements": [
+        "3+ years of experience in AI/ML projects",
+        "Proficiency in Python and ML libraries (scikit-learn, TensorFlow, PyTorch)",
+        "Experience with LLMs and generative AI APIs",
+        "Excellent communication skills"
+      ]
+    }
+  },
+  "benefits": {
+    "salary": "Competitive salary",
+    "remote": "Remote or hybrid work",
+    "training": "Continuous training",
+    "flexibility": "Flexible hours"
+  },
+  "sections": {
+    "description": "Job Description",
+    "responsibilities": "Responsibilities",
+    "requirements": "Requirements",
+    "benefits": "What we offer"
+  },
+  "apply": {
+    "title": "Interested?",
+    "subtitle": "Send us your CV and tell us why you want to join the team.",
+    "button": "Apply now",
+    "emailSubject": "Application for"
+  },
+  "share": {
+    "title": "Share position"
+  },
+  "breadcrumb": {
+    "home": "Home",
+    "jobs": "Careers"
+  },
+  "notFound": {
+    "title": "Position not found",
+    "message": "The position you are looking for does not exist or is no longer available.",
+    "cta": "View all positions"
+  }
+}

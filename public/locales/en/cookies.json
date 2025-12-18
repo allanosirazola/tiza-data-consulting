@@ -1,0 +1,55 @@
+{
+  "home": "Home",
+  "title": "Cookie Policy",
+  "metaDescription": "Information about the use of cookies on the Tiza Data Consulting website.",
+  "lastUpdated": "Last updated",
+  "updateDate": "January 2025",
+  "sections": {
+    "whatAreCookies": {
+      "title": "What are cookies?",
+      "content": "Cookies are small text files that websites store on your device (computer, tablet, or mobile) when you visit them. They are widely used to make websites work more efficiently, as well as to provide information to website owners."
+    },
+    "typesOfCookies": {
+      "title": "Types of cookies",
+      "necessary": "Necessary",
+      "optional": "Optional",
+      "technical": {
+        "title": "Technical cookies",
+        "description": "These are essential for the basic functioning of the website. They enable navigation through the site and the use of basic features such as the language selector."
+      },
+      "analytics": {
+        "title": "Analytics cookies",
+        "description": "They help us understand how visitors interact with our website by collecting information anonymously."
+      },
+      "marketing": {
+        "title": "Marketing cookies",
+        "description": "They are used to display relevant ads and measure the effectiveness of our advertising campaigns."
+      }
+    },
+    "cookiesWeUse": {
+      "title": "Cookies we use",
+      "table": {
+        "name": "Name",
+        "provider": "Provider",
+        "purpose": "Purpose",
+        "duration": "Duration"
+      },
+      "cookies": {
+        "locale": "Saves the user's language preference",
+        "ga": "Distinguishes unique users for statistics",
+        "gid": "Distinguishes users for 24h statistics"
+      },
+      "year": "year",
+      "years": "years",
+      "hours": "hours"
+    },
+    "manageCookies": {
+      "title": "How to manage cookies",
+      "content": "You can configure your browser to reject all cookies or to alert you when a cookie is being sent. However, if you reject cookies, some parts of the site may not function properly. Below, we show you how to manage cookies in the most popular browsers:"
+    },
+    "contact": {
+      "title": "Have any questions?",
+      "content": "If you have any questions about our cookie policy, please do not hesitate to contact us."
+    }
+  }
+}

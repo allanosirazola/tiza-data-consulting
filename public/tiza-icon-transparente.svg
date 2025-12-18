@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <!-- Gradiente principal -->
+    <linearGradient id="iconGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0EA5E9;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#06B6D4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#14B8A6;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Gradiente de acento -->
+    <linearGradient id="iconAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#3B82F6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8B5CF6;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Sombra -->
+    <filter id="iconShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0EA5E9" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+  
+  <!-- T estilizada con nodos -->
+  <g transform="translate(100, 100)" filter="url(#iconShadow)">
+    <!-- Barra horizontal -->
+    <rect x="-55" y="-50" width="110" height="16" rx="8" fill="url(#iconGradient)"/>
+    
+    <!-- Barra vertical -->
+    <rect x="-8" y="-42" width="16" height="92" rx="8" fill="url(#iconGradient)"/>
+    
+    <!-- Nodos -->
+    <circle cx="-42" cy="-42" r="7" fill="#F0F9FF"/>
+    <circle cx="-42" cy="-42" r="4" fill="url(#iconAccent)"/>
+    
+    <circle cx="42" cy="-42" r="7" fill="#F0F9FF"/>
+    <circle cx="42" cy="-42" r="4" fill="url(#iconAccent)"/>
+    
+    <circle cx="0" cy="-10" r="8" fill="#F0F9FF"/>
+    <circle cx="0" cy="-10" r="5" fill="url(#iconGradient)"/>
+    
+    <circle cx="0" cy="50" r="10" fill="#F0F9FF"/>
+    <circle cx="0" cy="50" r="6" fill="url(#iconAccent)"/>
+    
+    <!-- Líneas de conexión -->
+    <g stroke="url(#iconGradient)" stroke-width="1.5" fill="none" opacity="0.5">
+      <path d="M-42,-35 Q-21,-24 0,-10"/>
+      <path d="M42,-35 Q21,-24 0,-10"/>
+      <path d="M0,-2 L0,40"/>
+    </g>
+    
+    <!-- Puntos decorativos -->
+    <circle cx="-25" cy="-28" r="2" fill="#06B6D4" opacity="0.8"/>
+    <circle cx="25" cy="-28" r="2" fill="#06B6D4" opacity="0.8"/>
+  </g>
+</svg>

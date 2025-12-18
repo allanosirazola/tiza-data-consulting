@@ -1,0 +1,55 @@
+{
+  "home": "Inicio",
+  "title": "Política de Cookies",
+  "metaDescription": "Información sobre el uso de cookies en el sitio web de Tiza Data Consulting.",
+  "lastUpdated": "Última actualización",
+  "updateDate": "Enero 2025",
+  "sections": {
+    "whatAreCookies": {
+      "title": "¿Qué son las cookies?",
+      "content": "Las cookies son pequeños archivos de texto que los sitios web almacenan en tu dispositivo (ordenador, tablet o móvil) cuando los visitas. Se utilizan ampliamente para hacer que los sitios web funcionen de manera más eficiente, así como para proporcionar información a los propietarios del sitio."
+    },
+    "typesOfCookies": {
+      "title": "Tipos de cookies",
+      "necessary": "Necesaria",
+      "optional": "Opcional",
+      "technical": {
+        "title": "Cookies técnicas",
+        "description": "Son esenciales para el funcionamiento básico del sitio web. Permiten la navegación por el sitio y el uso de funciones básicas como el selector de idioma."
+      },
+      "analytics": {
+        "title": "Cookies de análisis",
+        "description": "Nos ayudan a entender cómo los visitantes interactúan con nuestro sitio web, recopilando información de forma anónima."
+      },
+      "marketing": {
+        "title": "Cookies de marketing",
+        "description": "Se utilizan para mostrar anuncios relevantes y medir la efectividad de nuestras campañas publicitarias."
+      }
+    },
+    "cookiesWeUse": {
+      "title": "Cookies que utilizamos",
+      "table": {
+        "name": "Nombre",
+        "provider": "Proveedor",
+        "purpose": "Finalidad",
+        "duration": "Duración"
+      },
+      "cookies": {
+        "locale": "Guarda la preferencia de idioma del usuario",
+        "ga": "Distingue usuarios únicos para estadísticas",
+        "gid": "Distingue usuarios para estadísticas de 24h"
+      },
+      "year": "año",
+      "years": "años",
+      "hours": "horas"
+    },
+    "manageCookies": {
+      "title": "Cómo gestionar las cookies",
+      "content": "Puedes configurar tu navegador para rechazar todas las cookies o para que te avise cuando se envía una cookie. Sin embargo, si rechazas las cookies, es posible que algunas partes del sitio no funcionen correctamente. A continuación, te mostramos cómo gestionar las cookies en los navegadores más populares:"
+    },
+    "contact": {
+      "title": "¿Tienes alguna pregunta?",
+      "content": "Si tienes cualquier consulta sobre nuestra política de cookies, no dudes en contactarnos."
+    }
+  }
+}

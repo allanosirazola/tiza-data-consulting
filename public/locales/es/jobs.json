@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "title": "Trabaja con Nosotros",
+    "description": "Únete a Tiza Data Consulting. Ofertas de empleo en ingeniería de datos, desarrollo y consultoría de IA."
+  },
+  "title": "Trabaja con Nosotros",
+  "subtitle": "¿Quieres formar parte de una consultora tecnológica innovadora? Consulta nuestras ofertas activas.",
+  "openPositions": "Ofertas activas",
+  "viewOffer": "Ver oferta",
+  "backToJobs": "Ver todas las ofertas",
+  "whyJoin": {
+    "title": "¿Por qué unirte a Tiza?",
+    "benefits": {
+      "flexibility": {
+        "title": "Flexibilidad",
+        "desc": "Trabajo remoto o híbrido según tus necesidades"
+      },
+      "growth": {
+        "title": "Crecimiento",
+        "desc": "Formación continua y plan de carrera personalizado"
+      },
+      "projects": {
+        "title": "Proyectos",
+        "desc": "Trabaja con tecnologías punteras y clientes top"
+      }
+    }
+  },
+  "spontaneous": {
+    "title": "¿No encuentras tu puesto ideal?",
+    "subtitle": "Envíanos tu CV y te contactaremos cuando surja una oportunidad acorde a tu perfil.",
+    "cta": "Enviar candidatura"
+  },
+  "types": {
+    "fullTime": "Tiempo completo",
+    "partTime": "Tiempo parcial",
+    "contract": "Contrato"
+  },
+  "departments": {
+    "engineering": "Ingeniería de Datos",
+    "development": "Desarrollo",
+    "ai": "Inteligencia Artificial"
+  },
+  "positions": {
+    "dataEngineer": {
+      "title": "Ingeniero/a de Datos",
+      "location": "Madrid / Remoto",
+      "excerpt": "Diseña y construye pipelines de datos escalables en la nube.",
+      "description": "¿Te apasiona el mundo de los datos? Buscamos un/a Ingeniero/a de Datos para diseñar, construir y mantener pipelines de datos escalables en la nube. Trabajarás con las últimas tecnologías del sector y participarás en proyectos desafiantes para clientes de primer nivel.",
+      "responsibilities": [
+        "Diseñar e implementar arquitecturas de datos escalables",
+        "Desarrollar pipelines ETL/ELT robustos y eficientes",
+        "Optimizar el rendimiento de consultas y procesos de datos",
+        "Colaborar con equipos de analítica e IA para entregar soluciones de datos"
+      ],
+      "requirements": [
+        "3+ años de experiencia en ingeniería de datos",
+        "Dominio de Python y SQL",
+        "Experiencia con plataformas cloud (AWS, Azure o GCP)",
+        "Conocimientos de herramientas de Big Data (Spark, Databricks, etc.)"
+      ]
+    },
+    "fullstack": {
+      "title": "Desarrollador/a Fullstack",
+      "location": "Remoto",
+      "excerpt": "Desarrolla soluciones web y apps innovadoras con React y Node.js.",
+      "description": "Únete a nuestro equipo de desarrollo para crear soluciones web y aplicaciones innovadoras. Buscamos perfiles con experiencia en React, Node.js y ganas de aprender y aportar en un entorno dinámico y colaborativo.",
+      "responsibilities": [
+        "Desarrollar aplicaciones web con React y Node.js",
+        "Diseñar e implementar APIs REST y GraphQL",
+        "Participar en la toma de decisiones técnicas del equipo",
+        "Realizar code reviews y mentorizar a desarrolladores junior"
+      ],
+      "requirements": [
+        "3+ años de experiencia en desarrollo fullstack",
+        "Dominio de React, TypeScript y Node.js",
+        "Experiencia con bases de datos SQL y NoSQL",
+        "Conocimientos de CI/CD y metodologías ágiles"
+      ]
+    },
+    "aiConsultant": {
+      "title": "Consultor/a de Inteligencia Artificial",
+      "location": "Madrid / Híbrido",
+      "excerpt": "Participa en proyectos de machine learning, NLP y automatización.",
+      "description": "Si te apasiona la IA y quieres ayudar a empresas a transformar sus procesos, ¡te buscamos! Participarás en proyectos de machine learning, NLP y automatización con IA generativa para clientes de diversos sectores.",
+      "responsibilities": [
+        "Diseñar e implementar soluciones de machine learning",
+        "Desarrollar modelos de NLP y procesamiento de texto",
+        "Integrar soluciones de IA generativa en aplicaciones empresariales",
+        "Comunicar resultados y recomendaciones a clientes"
+      ],
+      "requirements": [
+        "3+ años de experiencia en proyectos de IA/ML",
+        "Dominio de Python y librerías de ML (scikit-learn, TensorFlow, PyTorch)",
+        "Experiencia con LLMs y APIs de IA generativa",
+        "Excelentes habilidades de comunicación"
+      ]
+    }
+  },
+  "benefits": {
+    "salary": "Salario competitivo",
+    "remote": "Trabajo remoto o híbrido",
+    "training": "Formación continua",
+    "flexibility": "Flexibilidad horaria"
+  },
+  "sections": {
+    "description": "Descripción del puesto",
+    "responsibilities": "Responsabilidades",
+    "requirements": "Requisitos",
+    "benefits": "Lo que ofrecemos"
+  },
+  "apply": {
+    "title": "¿Te interesa?",
+    "subtitle": "Envíanos tu CV y cuéntanos por qué quieres unirte al equipo.",
+    "button": "Aplicar ahora",
+    "emailSubject": "Candidatura para"
+  },
+  "share": {
+    "title": "Compartir oferta"
+  },
+  "breadcrumb": {
+    "home": "Inicio",
+    "jobs": "Trabajos"
+  },
+  "notFound": {
+    "title": "Oferta no encontrada",
+    "message": "La oferta que buscas no existe o ya no está disponible.",
+    "cta": "Ver todas las ofertas"
+  }
+}

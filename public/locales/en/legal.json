@@ -1,0 +1,134 @@
+{
+  "common": {
+    "home": "Home"
+  },
+  "legalNotice": {
+    "title": "Legal Notice",
+    "metaDescription": "Legal notice and terms of use for the Tiza Data Consulting website.",
+    "lastUpdated": "Last updated",
+    "updateDate": "January 2025",
+    "sections": {
+      "companyInfo": {
+        "title": "Company Information",
+        "companyName": "Company Name",
+        "cif": "Tax ID",
+        "address": "Registered Address",
+        "email": "Email",
+        "phone": "Phone",
+        "registry": "Commercial Registry"
+      },
+      "termsOfUse": {
+        "title": "Terms of Use",
+        "content1": "Access to and use of this website grants you the status of user and implies full and unreserved acceptance of each and every provision included in this Legal Notice.",
+        "content2": "The user agrees to make appropriate use of the contents and services that Tiza Data Consulting offers through its web portal and not to use them for illegal activities or activities contrary to good faith and legal order."
+      },
+      "intellectualProperty": {
+        "title": "Intellectual and Industrial Property",
+        "content1": "All contents of the website, including texts, photographs, graphics, images, icons, technology, software, as well as its graphic design and source codes, constitute a work whose ownership belongs to Tiza Data Consulting. No exploitation rights over them are transferred to the user beyond what is strictly necessary for the correct use of the website.",
+        "content2": "Trademarks, trade names, or distinctive signs are owned by Tiza Data Consulting. Access to the website does not grant any rights over said trademarks, trade names, and/or distinctive signs."
+      },
+      "liability": {
+        "title": "Limitation of Liability",
+        "content1": "Tiza Data Consulting is not responsible for:",
+        "list1": "The lack of availability, maintenance, and effective functioning of the website or its services and content.",
+        "list2": "The lack of usefulness, adequacy, or validity of the website or its services or content to meet specific needs, activities, results, or expectations of users.",
+        "list3": "The existence of viruses, malicious programs, or harmful elements in the content.",
+        "list4": "The reception, acquisition, storage, dissemination, or transmission of content by users."
+      },
+      "links": {
+        "title": "Third-Party Links",
+        "content": "This website may contain links to third-party websites. Tiza Data Consulting assumes no responsibility for the content, accuracy, or privacy practices of third-party websites linked from this site."
+      },
+      "applicableLaw": {
+        "title": "Applicable Law and Jurisdiction",
+        "content": "For the resolution of all disputes or issues related to this website or the activities carried out therein, Spanish law shall apply, to which the parties expressly submit. The Courts and Tribunals of Madrid shall be competent for the resolution of all conflicts arising from or related to its use."
+      },
+      "contact": {
+        "title": "Have any questions?",
+        "content": "If you have any questions related to this legal notice, please do not hesitate to contact us."
+      }
+    }
+  },
+  "privacyPolicy": {
+    "title": "Privacy Policy",
+    "metaDescription": "Privacy policy and data protection of Tiza Data Consulting in compliance with GDPR.",
+    "lastUpdated": "Last updated",
+    "updateDate": "January 2025",
+    "gdprBanner": {
+      "title": "GDPR Compliance",
+      "content": "This privacy policy is designed to comply with the General Data Protection Regulation (GDPR) of the European Union and the Spanish Organic Law on Data Protection and Guarantee of Digital Rights (LOPDGDD)."
+    },
+    "sections": {
+      "dataController": {
+        "title": "Data Controller",
+        "company": "Company",
+        "cif": "Tax ID",
+        "address": "Address",
+        "dpo": "Data Protection Officer"
+      },
+      "dataCollection": {
+        "title": "Data We Collect",
+        "intro": "We collect different types of information to provide and improve our services:",
+        "identification": {
+          "title": "Identification data",
+          "name": "Full name",
+          "email": "Email address",
+          "phone": "Phone number",
+          "company": "Company"
+        },
+        "technical": {
+          "title": "Technical data",
+          "ip": "IP address",
+          "browser": "Browser type",
+          "device": "Device used",
+          "navigation": "Navigation data"
+        }
+      },
+      "purpose": {
+        "title": "Purpose of Processing",
+        "intro": "Your personal data will be processed for the following purposes:",
+        "list1": "Managing information and contact requests made through the website forms.",
+        "list2": "Sending commercial communications about our services, with prior express consent.",
+        "list3": "Managing recruitment processes when you submit your application.",
+        "list4": "Analyzing website usage to improve our services and user experience."
+      },
+      "legalBasis": {
+        "title": "Legal Basis for Processing",
+        "intro": "The legal basis for processing your data depends on the type of processing:",
+        "consent": "Consent of the data subject: for sending commercial communications.",
+        "contract": "Performance of a contract: for the provision of contracted services.",
+        "legitimateInterest": "Legitimate interest: to improve our services and website security.",
+        "legalObligation": "Legal obligation: to comply with applicable legal obligations."
+      },
+      "retention": {
+        "title": "Data Retention",
+        "content": "Personal data will be retained while the business relationship is maintained or for the years necessary to comply with legal obligations. Once the relationship has ended, the data will be blocked during the limitation period for any legal actions that may arise and will be deleted once this period has elapsed."
+      },
+      "rights": {
+        "title": "User Rights",
+        "intro": "In accordance with the GDPR, you have the following rights:",
+        "access": "Access",
+        "rectification": "Rectification",
+        "erasure": "Erasure",
+        "restriction": "Restriction",
+        "portability": "Portability",
+        "objection": "Objection",
+        "exercise": "To exercise these rights, you can send a request to dpo@tizadataconsulting.com attaching a copy of your ID or equivalent identification document."
+      },
+      "thirdParties": {
+        "title": "Data Disclosure to Third Parties",
+        "content": "Data will not be transferred to third parties, except by legal obligation. If any transfer is necessary, the user will be informed in advance and their consent will be requested when required by current regulations."
+      },
+      "security": {
+        "title": "Security Measures",
+        "content": "Tiza Data Consulting has adopted the necessary technical and organizational measures to guarantee the security and integrity of personal data, as well as to prevent their alteration, loss, unauthorized processing or access, in accordance with the state of technology, the nature of the stored data, and the risks to which they are exposed."
+      },
+      "contact": {
+        "title": "Contact and Complaints",
+        "content": "If you have any questions about our privacy policy or want to exercise your rights, contact our Data Protection Officer. You can also file a complaint with the Spanish Data Protection Agency (AEPD).",
+        "dpoEmail": "dpo@tizadataconsulting.com",
+        "aepd": "Go to AEPD"
+      }
+    }
+  }
+}
